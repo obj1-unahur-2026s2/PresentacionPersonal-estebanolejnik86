@@ -4,10 +4,10 @@
 ## Presentación Personal
 
 ### Datos Personales
-- Mi nombre es:
-- Vivo en
+- Mi nombre es: Esteban Dario Olejnik
+- Vivo en Ituzaingo
 
 
 ### Otra Información
-- Este es mi primer contacto con github
-- Tengo un gato que se llama Timoteol
+- Estoy cursando la tecnicatura en programacion en UNAHUR
+- En Proceso de aprendizaje constante, no hay preguntas tontas sino tontos que no preguntan ✅
